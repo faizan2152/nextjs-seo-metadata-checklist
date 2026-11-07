@@ -4,6 +4,7 @@ A practical, copy-and-paste reference for configuring **Next.js App Router (`Met
 
 ## Live Interactive Generators (Free, No Signup)
 
+- **[Free ChatGPT Visibility Checker & AI Search Scanner](https://www.nitroserp.com/tools/chatgpt-visibility-checker)** — Live scanner for `OAI-SearchBot`, `PerplexityBot`, `/llms.txt`, and JSON-LD entity signals.
 - **[Next.js Metadata API Code Generator](https://www.nitroserp.com/tools/nextjs-metadata-generator)** — Generate typed `export const metadata: Metadata` and `generateMetadata()` TypeScript snippets.
 - **[Free `/llms.txt` Generator for AI Search](https://www.nitroserp.com/tools/llms-txt-generator)** — Create a spec-compliant `/llms.txt` file for ChatGPT, Claude, and Perplexity discovery.
 - **[Google Search Console (GSC) RE2 Regex Generator](https://www.nitroserp.com/tools/gsc-regex-generator)** — Build RE2 regular expressions for question queries, 4+ word long-tail keywords, and brand exclusions.
