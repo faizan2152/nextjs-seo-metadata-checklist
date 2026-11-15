@@ -2,15 +2,20 @@
 
 A practical, copy-and-paste reference for configuring **Next.js App Router (`Metadata` API)**, **JSON-LD structured data**, **AI crawler `robots.txt` rules (`OAI-SearchBot` vs `GPTBot`)**, **`/llms.txt` markdown indexes**, and **Google Search Console RE2 regex filters**.
 
+> **Live Web Reference Sheet:** [https://faizan2152.github.io/nextjs-seo-metadata-checklist/](https://faizan2152.github.io/nextjs-seo-metadata-checklist/)
+
 ## Live Interactive Generators (Free, No Signup)
 
 - **[Free ChatGPT Visibility Checker & AI Search Scanner](https://www.nitroserp.com/tools/chatgpt-visibility-checker)** — Live scanner for `OAI-SearchBot`, `PerplexityBot`, `/llms.txt`, and JSON-LD entity signals.
 - **[Next.js Metadata API Code Generator](https://www.nitroserp.com/tools/nextjs-metadata-generator)** — Generate typed `export const metadata: Metadata` and `generateMetadata()` TypeScript snippets.
 - **[Free `/llms.txt` Generator for AI Search](https://www.nitroserp.com/tools/llms-txt-generator)** — Create a spec-compliant `/llms.txt` file for ChatGPT, Claude, and Perplexity discovery.
 - **[Google Search Console (GSC) RE2 Regex Generator](https://www.nitroserp.com/tools/gsc-regex-generator)** — Build RE2 regular expressions for question queries, 4+ word long-tail keywords, and brand exclusions.
-- **[JSON-LD Schema Markup Generator](https://www.nitroserp.com/tools/schema-markup-generator)** — Generate validated `Article`, `BreadcrumbList`, and `FAQPage` JSON-LD scripts.
+- **[JSON-LD Schema Markup Generator](https://www.nitroserp.com/tools/schema-markup-generator)** — Generate validated `FAQPage`, `BreadcrumbList`, `Article`, `Organization`, `SoftwareApplication`, and `LocalBusiness` JSON-LD scripts.
+- **[Canonical URL Generator & Normalizer](https://www.nitroserp.com/tools/canonical-url-generator)** — Strip `utm_*` / `fbclid` / `gclid` parameters and output HTML `<link rel="canonical">`, Next.js `Metadata`, and HTTP `Link:` headers.
+- **[Open Graph (`og:*`) & Social Card Generator](https://www.nitroserp.com/tools/open-graph-tag-generator)** — Create Open Graph & X/Twitter Card tags with live LinkedIn, X, and Discord previews.
 - **[AI Crawler `robots.txt` Generator](https://www.nitroserp.com/tools/robots-txt-generator)** — Configure `Googlebot`, `OAI-SearchBot`, `PerplexityBot`, and `GPTBot`.
-- **[Google SERP Snippet Simulator](https://www.nitroserp.com/tools/serp-preview)** — Preview desktop truncation and check title/description lengths.
+- **[Google SERP Snippet Simulator & Pixel Checker](https://www.nitroserp.com/tools/serp-preview)** — Preview `600px` desktop & mobile truncation, SERP pixel height, and H1 alignment.
+- **[Keyword & Phrase N-Gram Density Checker](https://www.nitroserp.com/tools/keyword-density-checker)** — Analyze 1-word, 2-word, and 3-word phrase frequency with stop-word filtering.
 - **[HTML & Live HTTP Status Link Checker](https://www.nitroserp.com/tools/broken-link-finder)** — Audit `<a href>` attributes and check live 200/301/404 responses.
 
 ---
@@ -93,3 +98,5 @@ Generate custom filters in the [GSC Regex Generator](https://www.nitroserp.com/t
 - [Fix "Sitemap Could Not Be Read" & "Couldn't Fetch" in GSC](https://www.nitroserp.com/blog/fix-sitemap-could-not-be-read-gsc) — Next.js `app/sitemap.ts`, Cloudflare Bot Fight Mode, and XML namespace debugging
 - [Next.js App Router Metadata API, OpenGraph & JSON-LD Guide (2026)](https://www.nitroserp.com/blog/nextjs-app-router-metadata-guide-2026)
 - [12 Google Search Console Regex Filters (RE2 Copy-Paste Guide 2026)](https://www.nitroserp.com/blog/google-search-console-regex-filters-2026)
+- [Google SERP Pixel Width, Height & Character Limits (2026 Cheat Sheet)](https://www.nitroserp.com/blog/serp-pixel-width-height-character-limits-2026)
+- [Fix "Duplicate, Google Chose Different Canonical Than User" in GSC (2026)](https://www.nitroserp.com/blog/canonical-tags-duplicate-google-chose-different-canonical-2026)

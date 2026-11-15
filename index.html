@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Next.js 15/16 App Router Technical SEO, JSON-LD &amp; AI Search Cheat Sheet (2026)</title>
+  <meta name="description" content="Open-source 2026 developer checklist for Next.js App Router Metadata API, JSON-LD structured data, SERP pixel width limits, OAI-SearchBot vs GPTBot robots.txt rules, and /llms.txt." />
+  <link rel="canonical" href="https://faizan2152.github.io/nextjs-seo-metadata-checklist/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Next.js 15/16 App Router Technical SEO &amp; AI Search Cheat Sheet (2026)" />
+  <meta property="og:description" content="Copy-paste configurations for Next.js Metadata API, JSON-LD Schema, OAI-SearchBot robots.txt, /llms.txt, and Google Search Console RE2 regex filters." />
+  <meta property="og:url" content="https://faizan2152.github.io/nextjs-seo-metadata-checklist/" />
+  <style>
+    :root {
+      --bg: #fcfaf5;
+      --card: #ffffff;
+      --ink: #0e0e0a;
+      --muted: #5b574d;
+      --border: #e5dfd1;
+      --gold: #9a7320;
+      --code-bg: #15171c;
+      --code-fg: #f3efe6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+      line-height: 1.18;
+      margin: 0 0 14px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 42px 0 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.08rem;
+      margin: 24px 0 10px;
+    }
+    p { margin: 0 0 16px; color: #2b2923; }
+    a {
+      color: var(--gold);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    a:hover { color: var(--ink); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 14px;
+      margin: 20px 0 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+    pre {
+      background: var(--code-bg);
+      color: var(--code-fg);
+      padding: 18px 20px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 13.5px;
+      line-height: 1.55;
+      margin: 14px 0 22px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    p code, li code, td code {
+      background: #f0eadc;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--card);
+      border: 1px solid var(--border);
+      margin: 16px 0 24px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: #f5f0e3;
+      font-weight: 600;
+    }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="eyebrow">Open-Source Developer Reference · Updated November 2026</span>
+      <h1>Next.js 15/16 App Router Technical SEO, JSON-LD &amp; AI Search Cheat Sheet</h1>
+      <p>
+        Copy-and-paste production configurations for the <strong>Next.js App Router (<code>Metadata</code> API)</strong>,
+        <strong>Google SERP pixel width &amp; height limits</strong>, <strong>Schema.org JSON-LD</strong>,
+        <strong><code>OAI-SearchBot</code> vs. <code>GPTBot</code> crawler policies</strong>, <strong><code>/llms.txt</code></strong>,
+        and <strong>Google Search Console RE2 regex filters</strong>.
+      </p>
+    </header>
+
+    <section aria-labelledby="generators">
+      <h2 id="generators" style="border-top:none;padding-top:0;margin-top:0;">Interactive Browser Generators (Free, No Signup)</h2>
+      <div class="grid">
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/nextjs-metadata-generator">Next.js Metadata API Generator</a></h3>
+          <p>Generate typed <code>export const metadata: Metadata</code> &amp; <code>generateMetadata()</code> TypeScript blocks.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/chatgpt-visibility-checker">ChatGPT Visibility Checker</a></h3>
+          <p>Live scanner for <code>OAI-SearchBot</code>, <code>PerplexityBot</code>, <code>/llms.txt</code>, and JSON-LD entity readiness.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/serp-preview">Google SERP Simulator &amp; Pixel Checker</a></h3>
+          <p>Measure proportional <code>600px</code> title width, SERP pixel height, and desktop/mobile truncation.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/schema-markup-generator">JSON-LD Schema Markup Generator</a></h3>
+          <p>Build validated <code>FAQPage</code>, <code>BreadcrumbList</code>, <code>Article</code>, <code>Organization</code>, and <code>LocalBusiness</code> JSON-LD.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/canonical-url-generator">Canonical URL Generator &amp; Normalizer</a></h3>
+          <p>Strip <code>utm_*</code> / <code>fbclid</code> / <code>gclid</code> parameters and output HTML, Next.js, and HTTP canonical headers.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/llms-txt-generator">Free /llms.txt Generator</a></h3>
+          <p>Create a spec-compliant root <code>/llms.txt</code> Markdown index for ChatGPT, Claude, and Perplexity.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/gsc-regex-generator">GSC RE2 Regex Filter Builder</a></h3>
+          <p>Build 1-click Google Search Console RE2 patterns for question queries and 4+ word long-tail keywords.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/open-graph-tag-generator">Open Graph &amp; Social Card Generator</a></h3>
+          <p>Create <code>og:*</code> and <code>twitter:card</code> meta tags with live LinkedIn, X, and Discord previews.</p>
+        </div>
+        <div class="card">
+          <h3><a href="https://www.nitroserp.com/tools/keyword-density-checker">Keyword &amp; N-Gram Density Checker</a></h3>
+          <p>Analyze 1-word, 2-word, and 3-word phrase frequency with stop-word filtering.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="serp-limits">
+      <h2 id="serp-limits">1. 2026 Google SERP Pixel Width &amp; Pixel Height Reference</h2>
+      <p>
+        Google truncates title links and snippets by rendered pixel width rather than raw character count. Test live strings in the
+        <a href="https://www.nitroserp.com/tools/title-tag-length-checker">Title Tag Pixel &amp; Length Checker</a> or read the full
+        <a href="https://www.nitroserp.com/blog/serp-pixel-width-height-character-limits-2026">2026 Google SERP Pixel Width &amp; Height Cheat Sheet</a>.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>SERP Element</th>
+            <th>Desktop Pixel Limit</th>
+            <th>Mobile Pixel Limit</th>
+            <th>Safe Character Range</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Title Link (<code>&lt;title&gt;</code>)</strong></td>
+            <td><code>~600px</code> width · <code>26px</code> line height</td>
+            <td><code>~520–550px</code> (up to 2 lines)</td>
+            <td>50–60 characters</td>
+          </tr>
+          <tr>
+            <td><strong>Meta Description</strong></td>
+            <td><code>~920–960px</code> (<code>44px</code> 2-line height)</td>
+            <td><code>~680px</code></td>
+            <td>120–155 characters</td>
+          </tr>
+          <tr>
+            <td><strong>Open Graph Image (<code>og:image</code>)</strong></td>
+            <td><code>1200 × 630 px</code> (<code>1.91:1</code>)</td>
+            <td><code>1200 × 630 px</code></td>
+            <td>Title &le; 65 chars</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="nextjs-metadata">
+      <h2 id="nextjs-metadata">2. Next.js App Router <code>Metadata</code> Configuration (<code>app/page.tsx</code>)</h2>
+      <p>
+        Always declare <code>metadataBase</code> and a clean self-referencing <code>alternates.canonical</code> path without query parameters so Google Search Console never flags
+        <a href="https://www.nitroserp.com/blog/canonical-tags-duplicate-google-chose-different-canonical-2026">"Duplicate, Google chose different canonical than user"</a>.
+        Customize this TypeScript snippet in the <a href="https://www.nitroserp.com/tools/nextjs-metadata-generator">Next.js Metadata Generator</a> or follow the
+        <a href="https://www.nitroserp.com/blog/nextjs-app-router-metadata-guide-2026">Next.js App Router Metadata API Guide</a>:
+      </p>
+<pre><code>import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://www.example.com"),
+  title: "Page Title Focused on User Task | Brand",
+  description: "Clear 120-155 character summary describing what the visitor can accomplish on this page.",
+  alternates: {
+    canonical: "/your-clean-slug",
+  },
+  openGraph: {
+    title: "Page Title Focused on User Task",
+    description: "Clear 120-155 character summary for LinkedIn, Slack, and Discord cards.",
+    url: "https://www.example.com/your-clean-slug",
+    siteName: "Brand",
+    type: "website",
+    images: [{ url: "/og-cover.png", width: 1200, height: 630, type: "image/png" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Page Title Focused on User Task",
+  },
+};</code></pre>
+    </section>
+
+    <section aria-labelledby="ai-crawlers">
+      <h2 id="ai-crawlers">3. Allow ChatGPT Search (<code>OAI-SearchBot</code>) While Blocking AI Training (<code>GPTBot</code>)</h2>
+      <p>
+        OpenAI separates its search citation crawler (<code>OAI-SearchBot</code>) from its foundation-model training scraper (<code>GPTBot</code>).
+        Generate a complete policy in the <a href="https://www.nitroserp.com/tools/robots-txt-generator">AI Crawler robots.txt Generator</a> and read
+        <a href="https://www.nitroserp.com/blog/oai-searchbot-vs-gptbot-robots-txt">OAI-SearchBot vs. GPTBot vs. ClaudeBot</a>:
+      </p>
+<pre><code>User-agent: *
+Allow: /
+Disallow: /api/
+
+# Allow clickable AI search citations
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Claude-SearchBot
+Allow: /
+
+# Opt out of foundation model training
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+    </section>
+
+    <section aria-labelledby="gsc-regex">
+      <h2 id="gsc-regex">4. Copy-Paste Google Search Console RE2 Regex Filters</h2>
+      <p>
+        Google Search Console uses RE2 syntax (no negative lookaheads). Build custom patterns in the
+        <a href="https://www.nitroserp.com/tools/gsc-regex-generator">GSC RE2 Regex Generator</a> or browse all
+        <a href="https://www.nitroserp.com/blog/google-search-console-regex-filters-2026">12 Google Search Console Regex Filters</a>:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Search Console Filter Goal</th>
+            <th>Filter Mode</th>
+            <th>RE2 Pattern</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Question Keywords (FAQ Ideas)</strong></td>
+            <td>Matches regex</td>
+            <td><code>(?i)^(who|what|where|when|why|how|can|does|is|are|should)\b</code></td>
+          </tr>
+          <tr>
+            <td><strong>4+ Word Long-Tail Queries</strong></td>
+            <td>Matches regex</td>
+            <td><code>^(\S+\s+){3,}\S+$</code></td>
+          </tr>
+          <tr>
+            <td><strong>Commercial &amp; Tool Intent</strong></td>
+            <td>Matches regex</td>
+            <td><code>(?i)\b(best|vs|alternative|free|tool|generator|checker|calculator)\b</code></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="guides">
+      <h2 id="guides">5. Technical SEO &amp; Schema Troubleshooting Guides</h2>
+      <ul>
+        <li><a href="https://www.nitroserp.com/blog/fix-sitemap-could-not-be-read-gsc">Fix "Sitemap Could Not Be Read" &amp; "Couldn't Fetch" in Google Search Console</a> (<a href="https://www.nitroserp.com/tools/xml-sitemap-generator">XML Sitemap Generator</a>)</li>
+        <li><a href="https://www.nitroserp.com/blog/breadcrumb-schema-missing-field-item">Fix Breadcrumb Schema Missing Field "item" in GSC</a> &amp; <a href="https://www.nitroserp.com/blog/breadcrumb-schema-practical-guide">Schema.org BreadcrumbList JSON-LD Examples</a></li>
+        <li><a href="https://www.nitroserp.com/blog/faq-schema-2026-what-still-works">FAQ Schema in 2026: Google Search Central Guidelines &amp; AI Extraction</a></li>
+        <li><a href="https://www.nitroserp.com/blog/youtube-seo-titles-descriptions-tags-2026">YouTube SEO Checklist 2026</a> (<a href="https://www.nitroserp.com/tools/youtube-title-generator">YouTube Title Generator</a> · <a href="https://www.nitroserp.com/tools/youtube-tag-generator">YouTube Tag Generator</a>)</li>
+        <li><a href="https://www.nitroserp.com/tools">Browse all 55+ Free Browser-Based SEO, AI &amp; Developer Utilities on NitroSERP</a> (<a href="https://www.nitroserp.com/tools/ai-meta-description-generator">AI Meta Description Generator</a> · <a href="https://www.nitroserp.com/tools/broken-link-finder">Live HTTP Status &amp; Link Checker</a> · <a href="https://www.nitroserp.com/tools/md5-hash-generator">MD5 32-Char Checksum Generator</a>)</li>
+      </ul>
+    </section>
+
+    <footer>
+      Maintained in <a href="https://github.com/faizan2152/nextjs-seo-metadata-checklist">faizan2152/nextjs-seo-metadata-checklist</a> · Powered by <a href="https://www.nitroserp.com/">NitroSERP Free SEO Tools</a>.
+    </footer>
+  </main>
+</body>
+</html>

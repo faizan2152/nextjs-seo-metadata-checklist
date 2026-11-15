@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faizan2152.github.io/nextjs-seo-metadata-checklist/sitemap.xml
