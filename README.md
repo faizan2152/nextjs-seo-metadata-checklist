@@ -100,3 +100,5 @@ Generate custom filters in the [GSC Regex Generator](https://www.nitroserp.com/t
 - [12 Google Search Console Regex Filters (RE2 Copy-Paste Guide 2026)](https://www.nitroserp.com/blog/google-search-console-regex-filters-2026)
 - [Google SERP Pixel Width, Height & Character Limits (2026 Cheat Sheet)](https://www.nitroserp.com/blog/serp-pixel-width-height-character-limits-2026)
 - [Fix "Duplicate, Google Chose Different Canonical Than User" in GSC (2026)](https://www.nitroserp.com/blog/canonical-tags-duplicate-google-chose-different-canonical-2026)
+
+- **Chrome Extension (Free on Chrome Web Store):** [NitroSERP — Technical SEO & AI Visibility Inspector](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
