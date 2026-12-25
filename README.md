@@ -101,4 +101,12 @@ Generate custom filters in the [GSC Regex Generator](https://www.nitroserp.com/t
 - [Google SERP Pixel Width, Height & Character Limits (2026 Cheat Sheet)](https://www.nitroserp.com/blog/serp-pixel-width-height-character-limits-2026)
 - [Fix "Duplicate, Google Chose Different Canonical Than User" in GSC (2026)](https://www.nitroserp.com/blog/canonical-tags-duplicate-google-chose-different-canonical-2026)
 
-- **Free Browser Extension:** [Chrome Web Store](https://chromewebstore.google.com/detail/komlmacjndhafjfjnfnmpkcdpfoodolc) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/nitroserp-seo-inspector/)
+- **Free Browser Extension (Chrome, Firefox & Edge):** [Chrome Web Store](https://chromewebstore.google.com/detail/komlmacjndhafjfjnfnmpkcdpfoodolc) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/nitroserp-seo-inspector/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/eapfbjdjfnkfmpkhkpinfhephjcadckj)
+
+## Multilingual SEO Tool Editions (6 Languages)
+
+- **Deutsch:** [Kostenlose SEO- & SERP-Tools](https://www.nitroserp.com/de) · [JSON-LD Schema Validator](https://www.nitroserp.com/de/tools/schema-markup-validator) · [Next.js Metadata Generator](https://www.nitroserp.com/de/tools/nextjs-metadata-generator)
+- **Español:** [Herramientas SEO y SERP Gratis](https://www.nitroserp.com/es) · [Validador Schema JSON-LD](https://www.nitroserp.com/es/tools/schema-markup-validator) · [Generador Metadata Next.js](https://www.nitroserp.com/es/tools/nextjs-metadata-generator)
+- **Português:** [Ferramentas de SEO e SERP Grátis](https://www.nitroserp.com/pt) · [Validador Schema JSON-LD](https://www.nitroserp.com/pt/tools/schema-markup-validator) · [Gerador Metadata Next.js](https://www.nitroserp.com/pt/tools/nextjs-metadata-generator)
+- **Français:** [Outils SEO & SERP Gratuits](https://www.nitroserp.com/fr) · [Validateur Schema JSON-LD](https://www.nitroserp.com/fr/tools/schema-markup-validator) · [Générateur Metadata Next.js](https://www.nitroserp.com/fr/tools/nextjs-metadata-generator)
+- **العربية:** [أدوات السيو ومعاينة جوجل المجانية](https://www.nitroserp.com/ar) · [فاحص Schema JSON-LD](https://www.nitroserp.com/ar/tools/schema-markup-validator) · [مولد Next.js Metadata](https://www.nitroserp.com/ar/tools/nextjs-metadata-generator)
